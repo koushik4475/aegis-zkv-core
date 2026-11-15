@@ -1,4 +1,7 @@
-# Aegis ZKV Core 🛡️⚡
+# Aegis ZKV Core | Rust Zero-Knowledge Identity Proofs and Selective Disclosure
+
+Aegis ZKV Core is a Rust cryptography project exploring zero-knowledge identity assertions, selective disclosure, unlinkable nullifiers, and Merkle membership proofs. The repository documents a proving engine and WebAssembly integration for browser or edge environments. Treat this as an implementation and research project until the cryptographic design, code, and dependencies have undergone independent security review.
+
 ### Hardware-Accelerated Zero-Knowledge Proof Identity Vault in Rust / WASM
 
 [![CI Pipeline](https://github.com/ER-brocode/aegis-zkv-core/actions/workflows/ci.yml/badge.svg)](https://github.com/ER-brocode/aegis-zkv-core/actions/workflows/ci.yml)
